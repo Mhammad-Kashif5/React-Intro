@@ -14,6 +14,9 @@ function intro() {
       <li>TypeScript</li>
       <li>Tailwind CSS</li>
     </ul>
+    <footer>
+      <p>Alright is reserved!</p>
+    </footer>
   </>
 }
 export default intro
